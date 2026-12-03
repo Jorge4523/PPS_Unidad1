@@ -1,32 +1,21 @@
-# Tarea 4 - Suite de Tests con `unittest`
+# Tarea 4 · Suite de tests con unittest
 
-**Autor:** Jorge Peña Sobrado  
-**Curso:** CETI  
-**Asignatura:** Puesta en Producción Segura (PPS)
+**Autor:** Jorge Peña Sobrado · CETI · Puesta en Producción Segura (PPS)
 
-## Descripción
-Suite de pruebas unitarias desarrollada con `unittest` para comprobar las tres funciones de las tareas anteriores (`esBinario`, `estaEnRango` y `estaEnLista`), incluyendo casos límite y entradas no válidas.
+Suite de pruebas `unittest` para `esBinario`, `estaEnRango` y `estaEnLista`.
 
-## Estructura del proyecto
-```text
-tarea4_unittest/
-├── src/
-│   ├── __init__.py
-│   ├── main.py
-│   └── funciones/
-│       ├── __init__.py
-│       ├── binario.py
-│       └── lista.py
-├── tests/
-│   ├── __init__.py
-│   └── test_suite_unittest.py
-├── .venv/
-├── .gitignore
-├── requirements.txt
-└── README.md
+## Estructura
+Ver el árbol de directorios en la memoria (`src/`, `tests/`, `.venv/`, `.gitignore`, `requirements.txt`).
+
+## Uso
+```bash
+python3 -m venv .venv
+source .venv/bin/activate          # Windows: .\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+# (los módulos src/binario y src/lista son los de las tareas 2 y 3)
 ```
 
-## Ejecución de los tests
+## Tests
 ```bash
 python -m unittest discover -s tests -v
 ```

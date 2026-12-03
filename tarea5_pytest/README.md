@@ -1,35 +1,21 @@
-# Tarea 5 - Suite de Tests con `pytest`
+# Tarea 5 · Suite de tests con pytest
 
-**Autor:** Jorge Peña Sobrado  
-**Curso:** CETI  
-**Asignatura:** Puesta en Producción Segura (PPS)
+**Autor:** Jorge Peña Sobrado · CETI · Puesta en Producción Segura (PPS)
 
-## Descripción
-Suite de pruebas unitarias equivalente a la Tarea 4, implementada con el framework de terceros `pytest` usando parametrización (`@pytest.mark.parametrize`), fixtures y comprobación de excepciones (`pytest.raises`).
+Suite equivalente a la tarea 4 usando `pytest` (parametrize, fixtures y `pytest.raises`).
 
-## Estructura del proyecto
-```text
-tarea5_pytest/
-├── src/
-│   ├── __init__.py
-│   ├── main.py
-│   └── funciones/
-│       ├── __init__.py
-│       ├── binario.py
-│       └── lista.py
-├── tests/
-│   ├── __init__.py
-│   └── test_suite_pytest.py
-├── .venv/
-├── .gitignore
-├── requirements.txt
-└── README.md
+## Estructura
+Ver el árbol de directorios en la memoria (`src/`, `tests/`, `.venv/`, `.gitignore`, `requirements.txt`).
+
+## Uso
+```bash
+python3 -m venv .venv
+source .venv/bin/activate          # Windows: .\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+# (los módulos src/binario y src/lista son los de las tareas 2 y 3)
 ```
 
-## Instalación y ejecución
+## Tests
 ```bash
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-pytest -v
+python -m pytest -v
 ```

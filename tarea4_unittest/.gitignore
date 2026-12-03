@@ -1,11 +1,10 @@
+# Entorno virtual y cachés de Python
 .venv/
 venv/
 __pycache__/
-*.py[cod]
-*$py.class
+*.pyc
 .pytest_cache/
-.coverage
-htmlcov/
-*.egg-info/
-dist/
-build/
+# Editores / sistema
+.vscode/
+.idea/
+.DS_Store

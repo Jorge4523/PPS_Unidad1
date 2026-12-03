@@ -1,32 +1,17 @@
-# Tarea 2 - Conversor Binario a Decimal (`binario.py`)
+# Tarea 2 · Conversor binario a decimal
 
-**Autor:** Jorge Peña Sobrado  
-**Curso:** CETI  
-**Asignatura:** Puesta en Producción Segura (PPS)
+**Autor:** Jorge Peña Sobrado · CETI · Puesta en Producción Segura (PPS)
 
-## Descripción
-Programa en Python 3 que solicita al usuario un número binario, valida la entrada mediante la función `esBinario(strbinario)` y muestra su equivalente en decimal.
+Programa `binario.py` que pide un número binario y lo muestra en decimal, con la función `esBinario(strbinario)`.
 
-## Estructura del proyecto
-```text
-tarea2_binario/
-├── src/
-│   ├── __init__.py
-│   ├── binario.py
-│   └── conversor/
-│       ├── __init__.py
-│       └── funciones.py
-├── tests/
-│   ├── __init__.py
-│   └── test_binario.py
-├── .venv/
-├── .gitignore
-├── requirements.txt
-└── README.md
-```
+## Estructura
+Ver el árbol de directorios en la memoria (`src/`, `tests/`, `.venv/`, `.gitignore`, `requirements.txt`).
 
-## Ejecución
+## Uso
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate          # Windows: .\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
 python -m src.binario
 ```
 
